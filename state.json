@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -24,6 +24,18 @@
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
+    },
+    "0f531eab-b9e9-5edc-8b43-76beb251bca3@unisr-imdp5": {
+      "active": true,
+      "event": {
+        "day": "2026-12-09",
+        "end": "12:30",
+        "start": "10:30",
+        "teacher": "ERNESTO LEVA",
+        "title": "Children's health"
+      },
+      "sequence": 0,
+      "stamp": "20261203T063157Z"
     },
     "116a3295-8a51-55a1-9481-225904c0cae3@unisr-imdp5": {
       "active": true,
@@ -324,6 +336,18 @@
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
+    },
+    "7d412bcb-55c5-51ed-b7f4-deded7508bfa@unisr-imdp5": {
+      "active": true,
+      "event": {
+        "day": "2026-12-09",
+        "end": "10:30",
+        "start": "08:30",
+        "teacher": "ERNESTO LEVA",
+        "title": "Children's health"
+      },
+      "sequence": 0,
+      "stamp": "20261203T063157Z"
     },
     "84a2c3a1-6a70-54b1-bc39-6bdc1472e9ec@unisr-imdp5": {
       "active": true,
