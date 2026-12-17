@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -45,18 +45,6 @@
         "start": "15:30",
         "teacher": "MANGIATERRA VIVIANA",
         "title": "Access to medicines in low-and middle-income Countries"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "14a78b2f-fd7b-5332-acde-3c1adb01512c@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-16",
-        "end": "17:30",
-        "start": "15:30",
-        "teacher": "PECORELLI NICOLO'",
-        "title": "Fundamentals of clinical research"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
@@ -325,18 +313,6 @@
       "sequence": 0,
       "stamp": "20261123T161712Z"
     },
-    "7bb0d3e9-035c-50a1-b740-e2b52f646c6a@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-16",
-        "end": "12:30",
-        "start": "10:30",
-        "teacher": "SALVATORE STEFANO",
-        "title": "Womens' health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
     "7d412bcb-55c5-51ed-b7f4-deded7508bfa@unisr-imdp5": {
       "active": true,
       "event": {
@@ -357,18 +333,6 @@
         "start": "10:30",
         "teacher": "MANFREDI ANGELO ANDREA M. A.",
         "title": "Medical approach to the patient: chronic care"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "8ca017da-6412-5514-b0da-8534da2936f7@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-16",
-        "end": "15:30",
-        "start": "13:30",
-        "teacher": "BERNARDO MARIA ESTER",
-        "title": "Children's health"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
@@ -428,18 +392,6 @@
         "end": "15:30",
         "start": "13:30",
         "teacher": "AIUTI ALESSANDRO",
-        "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "b21c68ec-b37e-5a5b-a826-4fdb4274d6ab@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-16",
-        "end": "10:30",
-        "start": "08:30",
-        "teacher": "BERNARDO MARIA ESTER",
         "title": "Children's health"
       },
       "sequence": 0,
