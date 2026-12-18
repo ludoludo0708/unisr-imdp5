@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -81,18 +81,6 @@
         "start": "08:30",
         "teacher": "AIUTI ALESSANDRO",
         "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "39d33a89-ec44-5be2-bfa5-0e0080f8c39c@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-17",
-        "end": "17:30",
-        "start": "15:30",
-        "teacher": "PERETTO GIOVANNI",
-        "title": "Precision Cardiology: Integrating Advanced ECG and Translational Research in the Management of Complex Cardiomyopathies"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
@@ -201,18 +189,6 @@
         "start": "10:30",
         "teacher": "SCARFO' LYDIA",
         "title": "Medical approach to the patient: chronic care"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "56492201-dfea-5dc0-a966-210844b4fe9b@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-17",
-        "end": "10:30",
-        "start": "08:30",
-        "teacher": "ORIGONI MASSIMO",
-        "title": "Womens' health"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
@@ -513,18 +489,6 @@
         "start": "13:30",
         "teacher": "LEVA ERNESTO",
         "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "e2f7a8a2-3e8a-51d2-8979-ce7585dbbe30@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-17",
-        "end": "12:30",
-        "start": "10:30",
-        "teacher": "DAMANTI SARAH",
-        "title": "Medical approach to the patient: chronic care"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
