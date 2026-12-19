@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -117,18 +117,6 @@
         "start": "10:30",
         "teacher": "SALVATORE STEFANO",
         "title": "Womens' health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "452ffab5-5a49-5c52-b357-a4899d30587b@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-18",
-        "end": "17:30",
-        "start": "15:30",
-        "teacher": "LUPO STANGHELLINI MARIA TERESA",
-        "title": "Supportive Care in Intensive Oncological Treatments"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
@@ -253,30 +241,6 @@
       "sequence": 0,
       "stamp": "20261123T161712Z"
     },
-    "6fd3ed3f-055c-5a01-8733-0434590ed8ee@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-18",
-        "end": "10:30",
-        "start": "08:30",
-        "teacher": "ORIGONI MASSIMO",
-        "title": "Womens' health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "73d15b09-89ec-5c08-a153-a2a849cd75d2@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-18",
-        "end": "12:30",
-        "start": "10:30",
-        "teacher": "DAMANTI SARAH",
-        "title": "Medical approach to the patient: chronic care"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
     "76298c76-5dfb-5a23-9c88-47f97e9f3913@unisr-imdp5": {
       "active": true,
       "event": {
@@ -381,18 +345,6 @@
         "start": "08:30",
         "teacher": "BERGAMINI ALICE",
         "title": "Womens' health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "ba5daedf-196a-55d7-a971-b89d82fe954b@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-18",
-        "end": "15:30",
-        "start": "13:30",
-        "teacher": "OGLIARI ANNA LUCIA",
-        "title": "Children's health"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
