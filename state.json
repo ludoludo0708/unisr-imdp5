@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -381,18 +381,6 @@
         "start": "08:30",
         "teacher": "BERNARDO MARIA ESTER",
         "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "cad7e22f-540b-564f-815d-50653e5a4c2a@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-19",
-        "end": "12:30",
-        "start": "10:30",
-        "teacher": "DAMANTI SARAH",
-        "title": "Medical approach to the patient: chronic care"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
