@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -36,18 +36,6 @@
       },
       "sequence": 0,
       "stamp": "20261203T063157Z"
-    },
-    "116a3295-8a51-55a1-9481-225904c0cae3@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-20",
-        "end": "17:30",
-        "start": "15:30",
-        "teacher": "MANGIATERRA VIVIANA",
-        "title": "Access to medicines in low-and middle-income Countries"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
     },
     "1ad86655-876c-56d9-843d-5a4a3203877a@unisr-imdp5": {
       "active": true,
@@ -277,18 +265,6 @@
       "sequence": 0,
       "stamp": "20261123T161712Z"
     },
-    "92750656-b6f5-5fb7-a187-e7667da4fd61@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-20",
-        "end": "15:30",
-        "start": "13:30",
-        "teacher": "OGLIARI ANNA LUCIA",
-        "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
     "a002282f-7a7c-595c-b654-ae60dad332da@unisr-imdp5": {
       "active": true,
       "event": {
@@ -297,18 +273,6 @@
         "start": "13:30",
         "teacher": "AIUTI ALESSANDRO",
         "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "a80249b9-7546-58da-bd93-3cbc31082368@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-20",
-        "end": "10:30",
-        "start": "08:30",
-        "teacher": "BERGAMINI ALICE",
-        "title": "Womens' health"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
