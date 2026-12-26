@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "events": {
     "01040088-70e3-5f81-b5ea-5168bc1c19c0@unisr-imdp5": {
       "active": true,
@@ -33,18 +33,6 @@
         "start": "08:30",
         "teacher": "OGLIARI ANNA LUCIA",
         "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "2e79709f-21a0-56d2-b89d-98ba0ea1f0cd@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-25",
-        "end": "10:30",
-        "start": "08:30",
-        "teacher": "SALVATORE STEFANO",
-        "title": "Womens' health"
       },
       "sequence": 0,
       "stamp": "20261123T161712Z"
@@ -85,18 +73,6 @@
       "sequence": 0,
       "stamp": "20261123T161712Z"
     },
-    "48fdbe60-00d7-5acd-90fe-d90afa4821e6@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-25",
-        "end": "15:30",
-        "start": "13:30",
-        "teacher": "BERNARDO MARIA ESTER",
-        "title": "Children's health"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
     "53ec6bcf-c59c-5c20-a13c-664f029e6bb6@unisr-imdp5": {
       "active": true,
       "event": {
@@ -128,18 +104,6 @@
         "end": "12:30",
         "start": "10:30",
         "teacher": "SCARFO' LYDIA",
-        "title": "Medical approach to the patient: chronic care"
-      },
-      "sequence": 0,
-      "stamp": "20261123T161712Z"
-    },
-    "57ded27d-efa0-54c7-8d88-975e5c6e8be9@unisr-imdp5": {
-      "active": true,
-      "event": {
-        "day": "2026-11-25",
-        "end": "12:30",
-        "start": "10:30",
-        "teacher": "MANFREDI ANGELO ANDREA M. A.",
         "title": "Medical approach to the patient: chronic care"
       },
       "sequence": 0,
